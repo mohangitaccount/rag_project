@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-community
+langchain-google-genai
+python-dotenv
+langchain-chroma
+langchain-huggingface
+pypdf
+sentence-transformers
+chromadb
+torchvision==0.28.0
